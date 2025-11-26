@@ -1,0 +1,17 @@
+{
+  "name": "node_init_tutorial",
+  "version": "1.0.0",
+  "description": "A tutorial project for node",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tutorial"
+  ],
+  "author": "AKokkinis",
+  "license": "ISC",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
